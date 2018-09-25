@@ -20,6 +20,7 @@ The only input is the users location which is taken using maps api. It can be ta
 
 ### Output : 
 We have only one output i.e the users current location is shown with a marker along with coordinate details.
+![](https://github.com/Joshmitha307/CS5551_team13-2_ICP/blob/master/icp5/Documentation/WhatsApp%20Image%202018-09-24%20at%2010.50.38%20PM.jpeg?raw=true)
 
 ...............
 
